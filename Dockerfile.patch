@@ -1,0 +1,5 @@
+FROM multi-agent-grf:v1
+
+RUN python3 -m pip install six
+
+RUN python3 -c "import gfootball.env; print('GRF import PASSED')"

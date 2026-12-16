@@ -1,0 +1,50 @@
+# macOS
+.DS_Store
+.AppleDouble
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# External Google Research Football repository
+/football/
+
+# Intermediate model checkpoints
+/checkpoints/*
+!/checkpoints/*_final.pt
+
+# Large evaluation trajectory data
+/results/*_steps.csv
+
+# Training logs
+*.log
+
+# Backup files
+*.bak
+*.bak.*
+*.tmp
+
+# Videos
+/videos/
+
+# IDE
+.vscode/
+.idea/
+
+# Smoke-test artifacts
+/checkpoints/*smoke*
+/results/*smoke*
+/results/dense_integration_*

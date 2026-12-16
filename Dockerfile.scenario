@@ -1,0 +1,5 @@
+FROM multi-agent-grf:v2
+
+COPY envs/custom_3_vs_3.py /usr/local/lib/python3.10/dist-packages/gfootball/scenarios/custom_3_vs_3.py
+
+RUN python3 -c "import gfootball.scenarios.custom_3_vs_3; print('Custom scenario import PASSED')"

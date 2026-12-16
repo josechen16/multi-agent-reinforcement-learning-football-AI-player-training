@@ -1,0 +1,12 @@
+.git
+.DS_Store
+__pycache__
+**/__pycache__
+checkpoints
+results
+figures
+reports
+videos
+*.log
+*.bak
+football/.git
